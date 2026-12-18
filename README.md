@@ -20,6 +20,10 @@ The latest commits may still be propagating while their Actions runs finish. [De
 - Python API endpoints: `POST /api/v1/sensitivity`, `POST /api/v1/uncertainty` (LHS/Monte Carlo) and `POST /api/v1/mcmc` (requires observations).\n- Tissue oxygen OAT sensitivity workspace: centered sweeps at −25%/+25% for effective diffusion, baseline perfusion, saturable consumption (Vmax/Km) and exchange-distance scale; reports mean pO₂ response and normalized elasticity with CSV export.
 - Python/FastAPI reference implementation with configurable structural parameters and a local OAT sensitivity endpoint (`POST /api/v1/sensitivity`).
 
+## Research relevance and limitations
+
+SPLEEN is a computational-physiology prototype focused on splanchnic perfusion; it is not a bioinformatics pipeline and does not currently investigate a rare disease. Its relevance to a biomedical research portfolio is the development of mechanistic models, numerical simulation, sensitivity analysis, and uncertainty workflows. Applying this framework to a rare disease would require a disease-specific physiological question, justified parameters, traceable experimental observations, and external validation. The current illustrative model must not be interpreted as patient-specific or clinically validated.
+
 ## Quick start
 Open `index.html` in a modern browser, or serve the repository locally:
 
